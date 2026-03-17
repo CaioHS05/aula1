@@ -1,0 +1,11 @@
+#caixa{
+    border: 3.75px solid palegreen;
+    background-color: black;
+    border-radius: 7.5px;
+    padding: 60px;
+}
+
+#textoCaixa{
+    color:white;
+    font-size: 30px;
+}
